@@ -47,7 +47,7 @@ Screenshot 2026-12-04 075557.png| Dashboard screenshot
 
 📊 Power BI Dashboard
 
-"Sales Dashboard" (Screenshot%202026-12-04%20075557.png)
+"Sales Dashboard" (Screenshot 2026-12-04 075557.png)
 
 🏁 Conclusion
 
